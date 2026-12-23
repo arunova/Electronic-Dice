@@ -126,13 +126,11 @@ The physical prototype is assembled inside a compact enclosure with seven LEDs a
 
 **[Explore All Prototype Images](Images/)**
 
-## 🎥 8. Working Demonstration
+## 🎥 Working Demonstration
 
-The working demonstration shows the actual hardware operation, including push-button activation and LED-based dice number indication.
+Watch the Electronic Dice prototype in operation.
 
-<p align="center">
-  ▶️ **[Watch Electronic Dice Working Demonstration](Demo/electronic_dice_demo.mp4)**
-</p>
+▶️ **[Click Here to View Working Demonstration (Video)](Demo/electronic_dice_demo.mp4)**
 
 ## 📂 9. Project Repository Structure
 
