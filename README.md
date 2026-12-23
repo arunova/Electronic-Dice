@@ -126,28 +126,13 @@ The physical prototype is assembled inside a compact enclosure with seven LEDs a
 
 **[Explore All Prototype Images](Images/)**
 
-## 🎥 Working Demonstration
+## 🎥 8. Working Demonstration
 
 Watch the Electronic Dice prototype in operation.
 
 ▶️ **[Click Here to View Working Demonstration (Video)](Demo/electronic_dice_demo.mp4)**
 
-## 📂 9. Project Repository Structure
-
-The project files are organized into separate directories for easy access and documentation.
-
-| Folder / File | Description |
-|---|---|
-| [Code](Code/) | Embedded C source program |
-| [Hardware](Hardware/) | Hardware documentation and circuit diagram |
-| [Components List](Hardware/components_list.md) | Component details |
-| [Pin Connections](Hardware/pin_connections.md) | Microcontroller pin configuration |
-| [Circuit Diagram](Hardware/circuit_diagram.png) | Complete circuit schematic |
-| [Images](Images/) | Hardware prototype photographs |
-| [Demo](Demo/) | Working demonstration video |
-| [Documentation](Documentation/) | Complete project report |
-
-## 📄 Project Documentation
+## 📄 9. Project Documentation
 
 The complete project report contains the design details, circuit diagram, hardware implementation, software code and working explanation.
 
