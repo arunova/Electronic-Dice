@@ -149,6 +149,12 @@ The project files are organized into separate directories for easy access and do
 | [Demo](Demo/) | Working demonstration video |
 | [Documentation](Documentation/) | Complete project report |
 
+## 📄 Project Documentation
+
+The complete project report contains the design details, circuit diagram, hardware implementation, software code and working explanation.
+
+📘 **[Click Here to View Project Documentation (PDF)](Documentation/Electronic_Dice_Project_Report.pdf)**
+
 ## 🛠️ 10. Technologies Used
 
 - PIC16F877A Microcontroller
